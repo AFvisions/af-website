@@ -1,0 +1,17 @@
+---
+# Deploys the live site from this repository to public_html.
+# cPanel runs these steps when you click "Deploy HEAD Commit" under
+# Files > Git Version Control.
+#
+# Only the files and folders listed below are copied. archive/, brand/,
+# new-site-mockups/, .claude/ and CLAUDE.md are never uploaded.
+# If you add a new top-level page or folder to the live site, add it here.
+#
+# Copying overwrites files with the same name but never deletes anything.
+# A file removed from the repository stays on the server until you delete
+# it in cPanel's File Manager.
+deployment:
+  tasks:
+    - export DEPLOYPATH=$HOME/public_html/
+    - /bin/cp index.html contact.html $DEPLOYPATH
+    - /bin/cp -R css js images partials portfolio codex $DEPLOYPATH

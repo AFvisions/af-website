@@ -193,6 +193,7 @@ The site is plain HTML and CSS hosted on Namecheap, with no build step. It is bu
 - When a page stops being used, move it to `archive/` and remove every link to it.
 - Partials load only through a server, so preview with Live Server, not by opening the file directly.
 - Do not upload `archive/`, `brand/` or `new-site-mockups/` to the host.
+- Deploying: cPanel's Git Version Control pulls this repository and runs `.cpanel.yml`, which copies only the live files into `public_html`. When a new top-level page or folder joins the live site, add it to `.cpanel.yml`. Copying never deletes, so remove retired files from the server by hand.
 
 ## Spacing and layout
 
