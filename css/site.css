@@ -794,7 +794,10 @@
     height: 240px;
   }
 
+  /* The image fills the 240px area and is cropped to fit, whatever its shape. */
   .case-tile__media img {
+    position: absolute;
+    inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
